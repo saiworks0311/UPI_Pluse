@@ -1,0 +1,5 @@
+type_id,transaction_type
+1,P2P
+2,P2M
+3,Bill Payment
+4,Recharge
